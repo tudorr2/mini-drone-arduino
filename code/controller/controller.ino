@@ -40,9 +40,7 @@ void setup()
   display.setTextColor(SSD1306_WHITE);
   display.setTextSize(1);
 
-  // verifica ca modulul NRF chiar raspunde. Fara modul, radio.write()
-  // poate intoarce "true" fals, deci "Link: OK" ar fi o minciuna.
-  radioOk = radio.begin() && radio.isChipConnected();
+   radioOk = radio.begin() && radio.isChipConnected();
   if (!radioOk)
   {
     Serial.println("NRF24L01 nu raspunde!");

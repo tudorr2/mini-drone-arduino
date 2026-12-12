@@ -12,16 +12,6 @@ A small drone built with an Arduino Nano, 4 brushed motors, an MPU6050 and an NR
 
 <img src="docs/images/drone.jpg" alt="Drone" width="600">
 
-**Status:** work in progress. The radio link and motor control work. IMU reading and stabilization are not done yet.
-
----
-
-## Gallery
-
-|                        PCB                        |                                IRL                                |                            3D view                            |
-| :-----------------------------------------------: | :---------------------------------------------------------------: | :-----------------------------------------------------------: |
-| <img src="./drone_sch.png" width="250" alt="PCB"> | <img src="docs/images/schematic.png" width="250" alt="Schematic"> | <img src="docs/images/3d-view.png" width="250" alt="3D view"> |
-
 ---
 
 ## Parts
@@ -53,20 +43,18 @@ A small drone built with an Arduino Nano, 4 brushed motors, an MPU6050 and an NR
 
 ## Pinout (drone)
 
-| Nano pin        | Connects to              |
-| --------------- | ------------------------ |
-| D6              | DRV1 AIN1 (motor 1, PWM) |
-| D2              | DRV1 AIN2 (LOW)          |
-| D3              | DRV1 BIN1 (motor 2, PWM) |
-| D4              | DRV1 BIN2 (LOW)          |
-| D5              | DRV2 AIN1 (motor 3, PWM) |
-| A0              | DRV2 AIN2 (LOW)          |
-| D9              | DRV2 BIN1 (motor 4, PWM) |
-| A1              | DRV2 BIN2 (LOW)          |
-| D7 / D8         | NRF CE / CSN             |
-| D11 / D12 / D13 | NRF MOSI / MISO / SCK    |
-| A4 / A5         | MPU6050 SDA / SCL        |
-| 5V              | Boost output             |
-| 3V3             | NRF VCC                  |
+| Nano pin        | Connects to                |
+| --------------- | -------------------------- |
+| D6              | DRV1 AIN1 (motor 1, PWM)   |
+| D3              | DRV1 BIN1 (motor 2, PWM)   |
+| D5              | DRV2 AIN1 (motor 3, PWM)   |
+| D9              | DRV2 BIN1 (motor 4, PWM)   |
+| D7 / D8         | NRF CE / CSN               |
+| D11 / D12 / D13 | NRF MOSI / MISO / SCK      |
+| A4 / A5         | MPU6050 SDA / SCL          |
+| 5V              | Boost output + MPU6050 VCC |
+| 3V3             | NRF VCC                    |
+| GND             | Common GND                 |
+| VIN             | Not connected              |
 
 ---
